@@ -1,4 +1,4 @@
-# The-Popcorn-Wars
+# Popcorn-Wars!!!!! >:)
 *A story-driven Prisoner's Dilemma game in Python.*
 
 It's raining, the lights are off, the movie is terrifying, and there is exactly one bowl of popcorn between you and your friend. Eat evenly and you both eat well. Grab handfuls and you eat more, as long as they don't grab too. Get it wrong and you're left with crumbs and a bruised sense of fairness.
