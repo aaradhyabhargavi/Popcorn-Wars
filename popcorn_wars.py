@@ -82,7 +82,7 @@ def intro():
     say("POPCORN WARS!!!!! >:)")
     say("-" * 40, 0.4)
     print()
-    f = ask("Before we begin: who are you having a sleepover with tonight? ") or "Robert Pattinson"
+    f = ask("Before we begin: who are you having a sleepover with tonight? ") or "Joseph Stalin"
     print()
     say("It's been raining since dinner, almost like the entire sky is ready to come down. "
         "Nobody is going anywhere tonight, which is fine because it's sleepover night anyway.", 0.6)
