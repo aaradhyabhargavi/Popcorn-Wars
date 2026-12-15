@@ -47,7 +47,7 @@ The whole game is one file, built from a handful of small blocks.
 - **Nash equilibrium.** An outcome where nobody can do better by changing only their own choice. When both players have a dominant strategy, they land on it. Here that is (grab, grab), worth 2 each.
 - **Pareto efficiency.** An outcome is Pareto efficient if nobody can be made better off without making someone else worse off. (3, 3) is Pareto efficient, while (2, 2) is not, since both players could be better off.
 
-That gap between the outcome rational players reach and the outcome they could have reached together is the dilemma. It is behind price wars, arms races, overfishing and climate negotiations.
+That gap between the outcome rational players reach and the outcome they could have reached together is the dilemma. It is behind price wars, arms races, overfishing and climate negotiations. 
 
 In this version your friend picks at random, so grabbing averages 3.5 popcorn a round against 1.5 for eating evenly, which is why it's so tempting. In the real world the game is usually repeated against a player who remembers what you did, and that changes everything.
 
