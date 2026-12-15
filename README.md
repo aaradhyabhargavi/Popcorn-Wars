@@ -36,8 +36,7 @@ The whole game is one file, built from a handful of small blocks.
 
 **The questions (`ask`).** A wrapper around `input()` that treats `q`, `quit` or `exit` as a signal to end the movie. It works by raising `KeyboardInterrupt`, which the main loop catches, so quitting always leads to the final summary instead of a crash.
 
-**The setup (`intro`).** Sets the scene, asks who you're having the sleepover with, and explains the two choices. Your friend's name is used throughout the rest of the game. If the name is left blank then Robert Pattinson is your guest. He seems to turn up everywhere these days, a sleepover at your house is hardly a stretch.
-
+**The setup (`intro`).** Sets the scene, asks who you're having the sleepover with, and explains the two choices. Your friend's name is used throughout the rest of the game. If the name is left blank then Joseph Stalin is your guest. You know cause. Well. "He ate all the grains."
 **The game loop (`main`).** Each round your friend's move is drawn with `random.choice`, you enter yours, the payoffs are looked up in `POINTS`, and the totals update. When you quit, it prints the final tally, the payoff matrix (`payoff_matrix`), a plain-English walk through why grabbing is tempting, and a verdict depending on whether you finished ahead, behind or level.
 
 ## The Economics
